@@ -1,0 +1,12 @@
+research_task:
+  description: >
+    Conduct detailed web research on the specified {topic},and scrape relevant websites
+    to gather comprehensive information.
+  expected_output: >
+    A structured summary of key findings, insights, statistics, and references ready to be used for content creation.
+
+blog_task:
+  description: >
+    Write a concise and engaging blog summary based on the research_agent’s findings.
+  expected_output: >
+    A polished, reader-friendly blog post that highlights the main takeaways and presents the information in an informative yet appealing tone.
